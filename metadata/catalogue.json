@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-natmus453",
+  "source_url": "https://samlinger.natmus.dk/dnt/object/269655",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "id": 269655,
+    "samling": "DNT",
+    "identifikation": "N.453.a",
+    "betegnelse": "Mønsterbog, 32 blade, 1780",
+    "klassifikationer": [
+      {
+        "term": "Vævning af bånd",
+        "system": "OBJECT_SAGLIG_REGISTRANT"
+      },
+      {
+        "term": "Syning og brodering",
+        "system": "OBJECT_SAGLIG_REGISTRANT"
+      },
+      {
+        "term": "Vævning af stof",
+        "system": "OBJECT_SAGLIG_REGISTRANT"
+      }
+    ],
+    "alternativeNumre": [
+      {
+        "type": "",
+        "nummer": "118/1893"
+      }
+    ]
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [
+    {
+      "museum_event": {
+        "id": "Dnt-68931",
+        "titel": "Accession",
+        "undertitel": "Gave",
+        "lokalitet": {
+          "koder": []
+        }
+      },
+      "source_url": "https://samlinger.natmus.dk/dnt/object/269655"
+    },
+    {
+      "museum_event": {
+        "id": "Dnt-199239",
+        "titel": "Brug",
+        "undertitel": "Sædvanlig brug",
+        "lokalitet": {
+          "koder": [],
+          "angivelser": "45"
+        }
+      },
+      "source_url": "https://samlinger.natmus.dk/dnt/object/269655"
+    }
+  ],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "10",
+    "id": "N.453.a",
+    "who": "unknown",
+    "when_label": "1780",
+    "when_start": "1780",
+    "when_end": "1780",
+    "date_on_record": "TRUE",
+    "where": "Copenhagen",
+    "place_type": "held here; origin unknown",
+    "country": "Denmark",
+    "repository": "Nationalmuseet",
+    "confidence": "high for repository",
+    "source": "Nationalmuseet, Danmarks Nyere Tid, object 269655, N.453.a, accession 118/1893"
+  },
+  "dataset_catalogue": {
+    "code": "N.453.a",
+    "title": "Sjónabók · N.453.a",
+    "author": "",
+    "place": "Copenhagen",
+    "year": "1780",
+    "holder": "Nationalmuseet",
+    "accession": "N.453.a",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://samlinger.natmus.dk/dnt/object/269655",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "not_available_in_consulted_records"
+  }
+}

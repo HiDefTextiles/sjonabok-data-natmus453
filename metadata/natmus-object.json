@@ -1,0 +1,65 @@
+{
+  "id": 269655,
+  "samling": "DNT",
+  "identifikation": "N.453.a",
+  "betegnelse": "Mønsterbog, 32 blade, 1780",
+  "klassifikationer": [
+    {
+      "term": "Vævning af bånd",
+      "system": "OBJECT_SAGLIG_REGISTRANT"
+    },
+    {
+      "term": "Syning og brodering",
+      "system": "OBJECT_SAGLIG_REGISTRANT"
+    },
+    {
+      "term": "Vævning af stof",
+      "system": "OBJECT_SAGLIG_REGISTRANT"
+    }
+  ],
+  "alternativeNumre": [
+    {
+      "type": "",
+      "nummer": "118/1893"
+    }
+  ],
+  "beskrivelser": [],
+  "materialer": [],
+  "maalinger": [],
+  "haendelser": [
+    {
+      "id": "Dnt-68931",
+      "titel": "Accession",
+      "undertitel": "Gave",
+      "lokalitet": {
+        "koder": []
+      }
+    },
+    {
+      "id": "Dnt-199239",
+      "titel": "Brug",
+      "undertitel": "Sædvanlig brug",
+      "lokalitet": {
+        "koder": [],
+        "angivelser": "45"
+      }
+    }
+  ],
+  "billeder": [
+    {
+      "id": "DNT-307951",
+      "kilde": "Cumulus",
+      "type": "STILL",
+      "undertype": "Blåt kort",
+      "filnavn": "08510255_b.tif"
+    },
+    {
+      "id": "DNT-315396",
+      "kilde": "Cumulus",
+      "type": "STILL",
+      "undertype": "Blåt kort",
+      "filnavn": "08510255_a.tif"
+    }
+  ],
+  "indexId": "dnt-269655"
+}
