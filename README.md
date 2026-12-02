@@ -2,7 +2,7 @@
 
 Digitised stitch grids from the manuscript held by Nationalmuseet. The dataset contains 89 two-colour grids, 0 multicolour or multi-mark grids, and 7 alphabet sheets.
 
-- [Browse and download the TXT grids](https://sjonabok.github.io/sjonabok-data-natmus453/)
+- [Browse and download the TXT grids](https://sjonabok.github.io/data-natmus453/)
 - [Source record](https://samlinger.natmus.dk/dnt/object/269655)
 - [Sjónabók source revision](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720)
 
